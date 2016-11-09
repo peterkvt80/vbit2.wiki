@@ -7,5 +7,7 @@ A page file must be in MRG tti format. VBIT2 takes page files and generates a te
 VBIT2 is a complete rewrite of vbit-pi-stream.
 
 ##Installing#
-Any Raspberry Pi will work with VBIT2. It requires a recent version of Rasbian. The instructions here use the PIXEL version of Rasbian.
-
+Install Rasbian. The instructions here use the PIXEL version of Rasbian. Get your Pi online using WiFi or wired ethernet.
+* Open a console window
+* cd /home/pi
+* wget -N https://raw.githubusercontent.com/peterkvt80/vbit2/master/getteletext

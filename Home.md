@@ -4,10 +4,9 @@ VBIT2 together with raspi-teletext implements teletext generation on a Raspberry
 
 A page file must be in MRG tti format. VBIT2 takes page files and generates a teletext stream from them. A teletext stream is simply a stream of character data. If you are an experimenter, you can feed the stream into other software and hardware. VBIT2 can be compiled and run on Windows or Linux.
 
-VBIT2 is a complete rewrite of vbit-pi-stream.
-
 ##Installing#
-If you already have installed vbit-pi-stream as an auto starting program, you'll need to disable it.
+VBIT2 is a replacement for vbit-pi-stream. If you already have installed vbit-pi-stream as an auto starting program, you'll need to disable it.  
+
     sudo update-rc.d -f vbit remove
 
 Install Rasbian. The instructions here use the PIXEL version of Rasbian. Get your Pi online using WiFi or wired ethernet.
@@ -18,15 +17,16 @@ This installs VBIT2 and Teefax pages.
 * `wget -N https://raw.githubusercontent.com/peterkvt80/vbit2/master/getvbit2`
 * `sudo chmod +x getvbit2`
 * `./getvbit2`
-This process puts a few useful scripts in the /home/pi directory
-You can start the system manually by typing ./vb2
-You can get the Teefax updates by typing ./updatePages.sh
+This process puts a few useful scripts in the /home/pi directory  
+You can start the system manually by typing `./vb2`  
+You can get the Teefax updates by typing `./updatePages.sh`  
 ###Making VBIT2 start automatically#
 * Open a console window
 * `cd /home/pi`
 * `sudo cp vbit2.sh /etc/init.d`
 * `sudo chmod 755 /etc/init.d/vbit2.sh`
 * `sudo update-rc.d vbit2.sh defaults`
+Don't worry about the insserv warnings
 ### Poll for Teefax pages every two minutes#
 Keep your Teefax pages up to date. Pages in the /home/pi/teletext folder are kept current by polling the Teefax server every two minutes. If there are any changes to pages then these are downloaded. So any changes will take no more than two minutes to get through.
 Edit the cron job:

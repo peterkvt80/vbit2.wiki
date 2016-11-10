@@ -11,8 +11,25 @@ If you already have installed vbit-pi-stream as an auto starting program, you'll
     sudo update-rc.d -f vbit remove
 
 Install Rasbian. The instructions here use the PIXEL version of Rasbian. Get your Pi online using WiFi or wired ethernet.
+###Installing a basic VBIT2 system#
+This installs VBIT2 and Teefax pages.
 * Open a console window
 * `cd /home/pi`
 * `wget -N https://raw.githubusercontent.com/peterkvt80/vbit2/master/getvbit2`
 * `sudo chmod +x getvbit2`
 * `./getvbit2`
+This process puts a few useful scripts in the /home/pi directory
+You can start the system manually by typing ./vb2
+You can get the Teefax updates by typing ./updatePages.sh
+###Making VBIT2 start automatically#
+* Open a console window
+* `cd /home/pi`
+* `sudo cp vbit2.sh /etc/init.d`
+* `sudo chmod 755 /etc/init.d/vbit2.sh`
+* `sudo update-rc.d vbit2.sh defaults`
+### Poll for Teefax pages every two minutes#
+Keep your Teefax pages up to date. Pages in the /home/pi/teletext folder are kept current by polling the Teefax server every two minutes. If there are any changes to pages then these are downloaded. So any changes will take no more than two minutes to get through.
+Edit the cron job:
+    `sudo crontab -e`
+Add this line to the end. It updates the pages every 2 minutes:
+    `*/2 * * * * /home/pi/updatePages.sh`

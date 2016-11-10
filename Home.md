@@ -19,7 +19,8 @@ This installs VBIT2 and Teefax pages.
 * `./getvbit2`
 This process puts a few useful scripts in the /home/pi directory  
 You can start the system manually by typing `./vb2`  
-You can get the Teefax updates by typing `./updatePages.sh`  
+You can get the Teefax updates by typing `./updatePages.sh`
+  
 ###Making VBIT2 start automatically#
 * Open a console window
 * `cd /home/pi`
@@ -27,6 +28,7 @@ You can get the Teefax updates by typing `./updatePages.sh`
 * `sudo chmod 755 /etc/init.d/vbit2.sh`
 * `sudo update-rc.d vbit2.sh defaults`
 Don't worry about the insserv warnings
+
 ### Poll for Teefax pages every two minutes#
 Keep your Teefax pages up to date. Pages in the /home/pi/teletext folder are kept current by polling the Teefax server every two minutes. If there are any changes to pages then these are downloaded. So any changes will take no more than two minutes to get through.
 Edit the cron job:

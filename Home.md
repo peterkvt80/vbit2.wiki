@@ -40,7 +40,7 @@ Don't worry about the insserv warnings
 
 ### Poll for Teefax pages every two minutes#
 Keep your Teefax pages up to date. Pages in the /home/pi/teletext folder are kept current by polling the Teefax server every two minutes. If there are any changes to pages then these are downloaded. So any changes will take no more than two minutes to get through.
-Edit the cron job:
-    `sudo crontab -e`
-Add this line to the end. It updates the pages every 2 minutes:
+Edit the cron job (If it asks you to select an editor, press 2 to select nano)  
+    `sudo crontab -e`  
+Add this line to the end. It updates the pages every 2 minutes:  
     `*/2 * * * * /home/pi/updatePages.sh`

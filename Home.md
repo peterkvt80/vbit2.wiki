@@ -18,6 +18,7 @@ Just for my own reference, this is how I get a Pi3 up and running. Your setup wi
 * Select the Raspberry icon and Preferences->Raspberry Pi Configuration. Select the Localisation option.
 * Select Set Timezone and set Europe/London.
 * Check that the other localisations are correct.
+
 ###Installing a basic Teefax system#
 This installs VBIT2 and Teefax pages.
 * Open a console window (Click on the Terminal icon in the menu bar)

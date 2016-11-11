@@ -9,8 +9,8 @@ These instructions details how to get Teefax running on a Raspberry Pi. Teefax i
 
     sudo update-rc.d -f vbit remove
 
-Install Rasbian as detailed at the [download page](https://www.raspberrypi.org/downloads/raspbian/) . The instructions here use the PIXEL version of Rasbian. Get your Pi online using WiFi or wired ethernet.  
-Just for my own reference, this is how I get a Pi3 up and running. Your setup will be different. A Pi3 with a wireless mouse and a bluetooth keyboard. 
+Install Rasbian Jessie as detailed at the [download page](https://www.raspberrypi.org/downloads/raspbian/) . Any recent Rasbian or NOOBS will do, but older Wheezy versions won't work. The instructions here use the PIXEL version of Rasbian. Get your Pi online using WiFi or wired ethernet.  
+Just for my own reference, this is how I get a Pi3 up and running. Your setup will be different. I use a Pi3 with a wireless mouse and a bluetooth keyboard. 
 * Start the system. It will boot into the desktop.
 * Click the Bluetooth logo and select the Add Device option
 * Press and hold the Bluetooth logo on the keyboard until the Pairing light flashes. Then follow the screen instructions to pair the keyboard.

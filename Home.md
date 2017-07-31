@@ -1,10 +1,10 @@
-#Welcome to the vbit2 wiki!
-##Introduction#
+# Welcome to the vbit2 wiki!
+## Introduction
 VBIT2 together with raspi-teletext implements teletext generation on a Raspberry Pi. VBIT2 handles carousels using a timer for precise timing unlike simpler systems. It also handles all transmission flags so it can be used for subtitles, newsflash and header inhibit etc. It has a system to format various fields such as time into the header and rows. VBIT2 loads files into memory and plays them out from there so it has a very low CPU usage. It has a file monitor which can add, update, and delete pages from memory whenever the corresponding page file is changed. 
 
 A page file must be in MRG tti format. VBIT2 takes page files and generates a teletext stream from them. A teletext stream is simply a stream of character data. If you are an experimenter, you can feed the stream into other software and hardware. VBIT2 can be compiled and run on Windows or Linux. VBIT2 will not run on Rasbian Wheezy. If you have Wheezy then you can still use [vbit-pi-stream](https://github.com/peterkvt80/vbit-pi-stream/wiki).
 
-##Installing#
+## Installing
 These instructions details how to get Teefax running on a Raspberry Pi. Teefax is a teletext service informally run by a number of contributors. The software that this uses is VBIT2 together with raspi-teletext. VBIT2 is a replacement for vbit-pi-stream. If you already have installed vbit-pi-stream as an auto starting program, you'll need to disable it.  
 
     sudo update-rc.d -f vbit remove
@@ -19,7 +19,7 @@ Just for my own reference, this is how I get a Pi3 up and running. Your setup wi
 * Select Set Timezone and set Europe/London.
 * Check that the other localisations are correct.
 
-###Installing a basic Teefax system#
+### Installing a basic Teefax system
 This installs VBIT2 and Teefax pages.
 * Open a console window (Click on the Terminal icon in the menu bar)
 * `cd /home/pi`
@@ -30,7 +30,7 @@ This process puts a few useful scripts in the /home/pi directory
 You can start the system manually by typing `./vb2`  
 You can get the Teefax updates by typing `./updatePages.sh`
   
-###Making VBIT2 start automatically#
+### Making VBIT2 start automatically
 * Open a console window
 * `cd /home/pi`
 * `sudo cp vbit2.sh /etc/init.d`
@@ -38,7 +38,7 @@ You can get the Teefax updates by typing `./updatePages.sh`
 * `sudo update-rc.d vbit2.sh defaults`
 Don't worry about the insserv warnings
 
-### Poll for Teefax pages every two minutes#
+### Poll for Teefax pages every two minutes
 Keep your Teefax pages up to date. Pages in the /home/pi/teletext folder are kept current by polling the Teefax server every two minutes. If there are any changes to pages then these are downloaded. So any changes will take no more than two minutes to get through.
 Edit the cron job (If it asks you to select an editor, press 2 to select nano)  
     `sudo crontab -e`  

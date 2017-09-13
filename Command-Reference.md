@@ -60,3 +60,21 @@ P777 Page 777 subpage 00 will be selected.
 
 P1**** All pages in magazine 1 will be selected
 
+## M – Delete Pages
+### Function
+This command enables the user to delete selected pages.
+### Syntax
+MD
+
+where : M = Command Identifier
+
+D = Delete Command
+
+## Acknowledgements
+The following acknowledgements are possible:
+* 0 = Good Command, pages deleted
+* 1 = Incorrect Syntax or no pages selected
+## Function
+To delete one or more pages from the page store, send a Select Page command to identify the required page(s), followed by a command of MD. To delete all pages, sending MD sent after a select page command of P*****.
+## Notes
+Details of the page definition are given in the Select Page P command above. This command when used in conjunction with the Select Page, Directory and Block Directory commands allows users to create, modify and delete pages.

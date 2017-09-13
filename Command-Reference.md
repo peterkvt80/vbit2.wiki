@@ -7,7 +7,7 @@ The fields are:-
 * pp = Page Number. Two hexadecimal digits. In the range '00' 'FF'.
 * ss = Subpage. A two digit number in the range 00-99. This is an internal reference used to identify subpages and repeated page versions. In the range '00' – '99'.
 
-The P command selects pages and other commands like M (modify) , L (set row) and R (read row) act on these selections.
+The P command selects pages for other commands like MD (delete) , L (set row) and R (read row) to act on.
 
 ## L- Update Line
 ###Function
@@ -62,7 +62,7 @@ P1**** All pages in magazine 1 will be selected
 
 ## M – Delete Pages
 ### Function
-This command enables the user to delete selected pages.
+This command deletes selected pages.
 ### Syntax
 MD
 
@@ -75,6 +75,4 @@ The following acknowledgements are possible:
 * 0 = Good Command, pages deleted
 * 1 = Incorrect Syntax or no pages selected
 ## Function
-To delete one or more pages from the page store, send a Select Page command to identify the required page(s), followed by a command of MD. To delete all pages, sending MD sent after a select page command of P*****.
-## Notes
-Details of the page definition are given in the Select Page P command above. This command when used in conjunction with the Select Page, Directory and Block Directory commands allows users to create, modify and delete pages.
+To delete one or more pages from the page store, send a Select Page command to identify the required page(s), followed by MD. To delete all pages, send MD after a select page command of P*****.

@@ -31,10 +31,7 @@ To set a line within the selected page(s) to all spaces, send the L command with
 a zero length text string, e.g. the Update Line command L15<CR> will set line
 15 in all selected pages to spaces.
 ## Notes
-In the case of the command to update Line 00, the Header Row, the 9th - 39th
-characters inclusive of <text> will be selected from the command and pasted
-into the corresponding column positions in that row. Columns 00-07 inclusive
-will be unchanged - thereby preserving the header control bytes.
+While Row 00, the Header Row can be updated, this will be replaced by the system-wide header.
 
 ## P – Select Pages for Action
 ### Function

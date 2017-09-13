@@ -7,25 +7,34 @@ The fields are:-
 * pp = Page Number. Two hexadecimal digits. In the range '00' 'FF'.
 * ss = Subpage. A two digit number in the range 00-99. This is an internal reference used to identify subpages and repeated page versions. In the range '00' – '99'.
 
+The P command selects pages and other commands like M (modify) , L (set row) and R (read row) act on these selections.
+
 ## P – Select Pages for Action
 ### Function
 The select page command is used to identify a page or set of pages for subsequent action. In defining the page or pages within a select page command, it is necessary to be able to identify the desired page or pages without ambiguity.
 This is done by use of the 'Page Identity', the constituent parts of which are
 explained in section 2.2.
-Syntax
+### Syntax
 P<Page Identity>
+
 where:
-Page Identity elements are defined in section 2.2
-Acknowledgements
+
+Page Identity elements are defined above.
+
+### Acknowledgements
 The following acknowledgements are possible:
-<nnn>0 = Good Command. Page(s) specified identified within this unit.
+
+* <nnn>0 = Good Command. Page(s) specified identified within this unit.
 where : nnn = number of matched pages placed on Page Action List
-1 = Bad Command e.g. page identity unacceptable or wild card used and no
+* 1 = Bad Command e.g. page identity unacceptable or wild card used and no
 match found.
-<001>8 = Command valid but the page did not exist. This only works when
+* <001>8 = Command valid but the page did not exist. This only works when
 not wildcarded and afterwards the page will exist as a newly created empty
 page.
-Examples
-P888,P888**,P8**,P*** All pages will be selected.
-P****1 Default Page 1 will be selected
+
+### Examples
+
+P777 Page 777 subpage 00 will be selected.
+
+P1**** All pages in magazine 1 will be selected
 

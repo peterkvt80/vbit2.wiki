@@ -7,6 +7,9 @@ For MRG style inserter control, the commands are simple text strings. These allo
 The interface can be used by a client for managing all aspects of the inserter operation. The original client was called TEDScheduler and served as the interface between the TED editor and an inserter. It could transfer pages to and from the inserter. It could also do inserter configuration. It could also run schedules to upload pages at particular times, change the header, run backups and archiving. 
 The aim is to get the command interface to be able to run with TEDScheduler but in the meantime you need to write your own client. What could you do? You can create, edit and delete pages. You can access individual lines and update them so you can put your own data in live.  You don't need to update the whole page so you can update banners without having to rewrite the whole page. You could drop your own data in from sensors such as the gyro on an astro Pi shield. It could take a data feed from Twitter, economics indicators, weather. You could link wxTED editor to show updates as you type. 
 
+## Summary
+See the command reference for more details
+
     P<mppss>
 
 Page Identity. Takes up to five digits, all of which can be wildcarded with *. Trailing digits default to 0. This is used to select a page or page range for the other commands to use.

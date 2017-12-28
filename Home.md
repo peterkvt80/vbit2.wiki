@@ -39,6 +39,7 @@ You can get the Teefax updates by typing `./updatePages.sh`
 
 If you are running Jessie or Stretch you should enable the service
 * `sudo systemctl enable vbit2`
+
 You can also start and stop the server with these commands
 * `sudo systemctl start vbit2`
 * `sudo systemctl stop vbit2`

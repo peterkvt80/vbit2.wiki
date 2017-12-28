@@ -37,11 +37,25 @@ You can get the Teefax updates by typing `./updatePages.sh`
 * `sudo chmod 755 /etc/init.d/vbit2.sh`
 * `sudo update-rc.d vbit2.sh defaults`
 
-If you are running Jessie or Stretch you should enable the service
+If you are running Stretch the above no longer works. Instead you can do this:
+
+Create a file called `/etc/systemd/system/vbit2.service` that contains
+
+```[Unit]
+Description=VBIT2 Teletext Service
+[Service]
+ExecStart=/home/pi/vb2
+[Install]
+WantedBy=multi-user.target
+```
+Then enable the vbit2 to start as a service.
+
 * `sudo systemctl enable vbit2`
 
-You can also start and stop the server with these commands
+You can also start the server with these commands
 * `sudo systemctl start vbit2`
+
+In theory you can also stop the server, but I haven't worked out this bit yet so it won't work
 * `sudo systemctl stop vbit2`
 
 ### Poll for Teefax pages every two minutes

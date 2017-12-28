@@ -37,7 +37,7 @@ You can get the Teefax updates by typing `./updatePages.sh`
 * `sudo chmod 755 /etc/init.d/vbit2.sh`
 * `sudo update-rc.d vbit2.sh defaults`
 
-If you are running Stretch the above no longer works. Instead you can do this:
+If you are running Stretch the above no longer works. Instead you can do this (also good for Jessie):
 
 Create a file called `/etc/systemd/system/vbit2.service` that contains
 

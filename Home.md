@@ -37,6 +37,12 @@ You can get the Teefax updates by typing `./updatePages.sh`
 * `sudo chmod 755 /etc/init.d/vbit2.sh`
 * `sudo update-rc.d vbit2.sh defaults`
 
+If you are running Jessie or Stretch you should enable the service
+* `sudo systemctl enable vbit2`
+You can also start and stop the server with these commands
+* `sudo systemctl start vbit2`
+* `sudo systemctl stop vbit2`
+
 ### Poll for Teefax pages every two minutes
 Keep your Teefax pages up to date. Pages in the /home/pi/teletext folder are kept current by polling the Teefax server every two minutes. If there are any changes to pages then these are downloaded. So any changes will take no more than two minutes to get through.
 Edit the cron job (If it asks you to select an editor, press 2 to select nano)  

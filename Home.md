@@ -41,7 +41,8 @@ If you are running Stretch the above no longer works. Instead you can do this (a
 
 Create a file called `/etc/systemd/system/vbit2.service` that contains
 
-```[Unit]
+```
+[Unit]
 Description=VBIT2 Teletext Service
 [Service]
 ExecStart=/home/pi/vb2

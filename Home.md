@@ -34,7 +34,7 @@ You can get the Teefax updates by typing `./updatePages.sh`
 * Open a console window
 * `cd /home/pi`
 * `sudo cp vbit2.sh /etc/init.d`
-* `sudo chmod 755 /etc/init.d/vbit2.sh`
+* `sudo chmod +x /etc/init.d/vbit2.sh`
 * `sudo update-rc.d vbit2.sh defaults`
 
 If you are running Stretch the above no longer works. Instead you can do this (also good for Jessie):

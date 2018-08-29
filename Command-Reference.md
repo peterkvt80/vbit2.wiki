@@ -1,5 +1,11 @@
 # Commands implemented by the XPT620 control interface
-Commands are a single character followed by parameters. There are no separators between the command and parameters. 
+Commands are a single character followed by parameters. There are no separators between the command and parameters.
+## Inserter Identity 
+A quick test to see if you are connected is to use the Y command.
+```
+Y
+VBIT620 Text Generator V2.01   0
+```
 ## Page Identity
 A page identity is a five digit number of the format mppss. Trailing digits can be omitted and default to '0'. Digits may be replaced by a wildcard '*'.
 The fields are:-

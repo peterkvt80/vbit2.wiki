@@ -15,7 +15,7 @@ Using netcat on a local terminal you could use
 
 nc 127.0.0.1 5570
 
-Type V to get the version information.
+Type Y to get the version information.
 ## Applications
 The interface can be used by a client for managing all aspects of the inserter operation. The original client was called TEDScheduler and served as the interface between the TED editor and an inserter. It could transfer pages to and from the inserter. It could also do inserter configuration. It could also run schedules to upload pages at particular times, change the header, run backups and archiving. 
 The aim is to get the command interface to be able to run with TEDScheduler but in the meantime you need to write your own client. What could you do? You can create, edit and delete pages. You can access individual lines and update them so you can put your own data in live.  You don't need to update the whole page so you can update banners without having to rewrite the whole page. You could drop your own data in from sensors such as the gyro on an astro Pi shield. It could take a data feed from Twitter, economics indicators, weather. You could link wxTED editor to show updates as you type. 

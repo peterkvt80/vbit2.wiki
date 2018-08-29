@@ -1,9 +1,11 @@
 A command interface is available via a network port. There are two types of message that can be sent. Newfor subtitle messages and MRG style ATP620/DTP620 commands. The port number is hard wired to 5570. Ideally it should be settable using the configuration file but this is not currently implemented.
 
-To enable the command processor, vbit2 should be run with enable_command_port. You can also supply the port number using command_port. command_port defaults to 5570 if not specified.
+To enable the command processor, vbit2 needs the config file to set enable_command_port true. You can also supply the port number using command_port which defaults to 5570 if not specified.
 
-./vbit2/vbit2 --dir /home/peter --enable_command_port=true
-
+So where is the config file? By default it is in the same location as the teletext pages and is called vbit.conf. The settings are documented inside this file. You need to set
+```
+enable_command_port=true
+```
 For subtitles the Newfor protocol is used. This is detailed in the Polistream Nufor document. See also my project newfor-subtitles for a client code example.
 
 For MRG style inserter control, the commands are simple text strings. These allow a client to create, update and delete pages. Telnet, Putty or netcat can be used as terminals. Very little of the command set is implemented.

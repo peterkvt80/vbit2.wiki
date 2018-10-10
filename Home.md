@@ -31,13 +31,6 @@ You can start the system manually by typing `./vb2`
 You can get the Teefax updates by typing `./updatePages.sh`
   
 ### Making VBIT2 start automatically
-* Open a console window
-* `cd /home/pi`
-* `sudo cp vbit2.sh /etc/init.d`
-* `sudo chmod +x /etc/init.d/vbit2.sh`
-* `sudo update-rc.d vbit2.sh defaults`
-
-If you are running Stretch the above no longer works. Instead you can do this (also good for Jessie):
 
 Create a file called `/etc/systemd/system/vbit2.service` that contains
 
@@ -49,7 +42,7 @@ ExecStart=/home/pi/vb2
 [Install]
 WantedBy=multi-user.target
 ```
-Then enable the vbit2 to start as a service.
+Then enable vbit2 to start as a service.
 
 * `sudo systemctl enable vbit2`
 

@@ -49,6 +49,8 @@ Then enable vbit2 to start as a service.
 You can also start the server with these commands
 * `sudo systemctl start vbit2`
 
+If you don't get a composite video signal make sure that you enable sdtv and disable hdmi_force_hotplug in /boot/config.txt
+
 In theory you can also stop the server, but I haven't worked out this bit yet so it won't work
 * `sudo systemctl stop vbit2`
 

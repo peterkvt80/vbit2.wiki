@@ -10,3 +10,8 @@ The Pi Zero does not have a connector. You can solder in a 1x2 pin header 0.1" p
 Once you can get the phono cable output it will plug directly into the video socket if the TV has such a connection. Otherwise get a Phono In to SCART adapter, making sure that it is an Input type or switchable, as the Output variety is useless in this case.
 ## Video Signal
 The teletext signal can not be generated at the same time as the HDMI. If you have your HDMI plugged in you may see teletext being generated at the top of the screen, but this can not be decoded. You must switch off, unplug the HDMI cable, and reboot.
+
+If you are not getting a composite video signal then you may have installed using NOOBS. You probably need to Make sure that /boot/config.txt has hdmi_force-hotplug=1 commented out like this.
+
+`# NOOBS Auto-generated Settings:`
+`# hdmi_force_hotplug=1`

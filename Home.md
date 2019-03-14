@@ -54,7 +54,7 @@ In theory you can also stop the server, but I haven't worked out this bit yet so
 
 If you don't get a composite video signal make sure that you enable sdtv and disable hdmi_force_hotplug.
 ```
-sudo /boot/config.txt
+sudo nano /boot/config.txt
 ```
 Make sure that you have this line uncommented
 ```

@@ -15,3 +15,6 @@ If you are not getting a composite video signal then you may have installed usin
 
 ```# NOOBS Auto-generated Settings:
 # hdmi_force_hotplug=1
+
+# Compatibility
+VBIT2 is hardware independent. However, raspi-teletext is specific to the Raspberry Pi. It currently runs on all versions of the Raspberry Pi except for Pi 4. 

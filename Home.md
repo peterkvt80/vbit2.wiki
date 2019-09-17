@@ -71,4 +71,4 @@ Keep your Teefax pages up to date. Pages in the /home/pi/teletext folder are kep
 Edit the cron job (If it asks you to select an editor, press 2 to select nano)  
     `sudo crontab -e`  
 Add this line to the end. It updates the pages every 2 minutes:  
-    `*/2 * * * * /home/pi/updatePages.sh`
+    `*/2 * * * * /home/pi/updatePages.sh >/dev/null 2>&1`

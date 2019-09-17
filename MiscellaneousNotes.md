@@ -13,8 +13,9 @@ The teletext signal can not be generated at the same time as the HDMI. If you ha
 
 If you are not getting a composite video signal then you may have installed using NOOBS. You probably need to Make sure that /boot/config.txt has hdmi_force-hotplug=1 commented out like this.
 
-```# NOOBS Auto-generated Settings:
+```
 # hdmi_force_hotplug=1
+```
 
 # Compatibility
 VBIT2 is hardware independent. However, raspi-teletext is specific to the Raspberry Pi. It currently runs on all versions of the Raspberry Pi except for Pi 4. 

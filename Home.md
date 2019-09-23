@@ -27,7 +27,7 @@ This installs VBIT2 and Teefax pages.
 * `sudo chmod +x getvbit2`
 * `./getvbit2`
 This process puts a few useful scripts in the /home/pi directory  
-You can start the system manually by typing `./vb2`  
+You can start the system manually by typing `./vbit2.sh start`  
 You can get the Teefax updates by typing `./updatePages.sh`
   
 ### Making VBIT2 start automatically

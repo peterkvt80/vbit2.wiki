@@ -2,14 +2,14 @@
 ## Introduction
 VBIT2 together with raspi-teletext implements teletext generation on a Raspberry Pi. VBIT2 handles carousels using a timer for precise timing unlike simpler systems. It also handles all transmission flags so it can be used for subtitles, newsflash and header inhibit etc. It has a system to format various fields such as time into the header and rows. VBIT2 loads files into memory and plays them out from there so it has a very low CPU usage. It has a file monitor which can add, update, and delete pages from memory whenever the corresponding page file is changed. 
 
-A page file must be in MRG tti format. VBIT2 takes page files and generates a teletext stream from them. A teletext stream is simply a stream of character data. If you are an experimenter, you can feed the stream into other software and hardware. VBIT2 can be compiled and run on Windows or Linux. VBIT2 will not run on Raspbian Wheezy. If you have Wheezy then you can still use [vbit-pi-stream](https://github.com/peterkvt80/vbit-pi-stream/wiki).
+A page file must be in MRG tti format. VBIT2 takes page files and generates a teletext stream from them. A teletext stream is simply a stream of character data. If you are an experimenter, you can feed the stream into other software and hardware. VBIT2 can be compiled and run on Windows or Linux. VBIT2 is currently tested using Stretch Rasbian.
 
 ## Installing
 These instructions details how to get Teefax running on a Raspberry Pi. Teefax is a teletext service informally run by a number of contributors. The software that this uses is VBIT2 together with raspi-teletext. VBIT2 is a replacement for vbit-pi-stream. If you already have installed vbit-pi-stream as an auto starting program, you'll need to disable it.  
 
     sudo update-rc.d -f vbit remove
 
-Install Raspbian Stretch (or Jessie) as detailed at the [download page](https://www.raspberrypi.org/downloads/raspbian/) . Any recent Raspbian or NOOBS will do, but older Wheezy versions won't work. The instructions here use the PIXEL version of Raspbian. Get your Pi online using WiFi or wired ethernet.  
+Install Raspbian Stretch (or Jessie) as detailed at the [download page](https://www.raspberrypi.org/downloads/raspbian/) . Any recent Raspbian or NOOBS will do and the Stretch version is our current test platform. Get your Pi online using WiFi or wired ethernet.  
 Just for my own reference, this is how I get a Pi3 up and running. Your setup will be different. I use a Pi3 with a wireless mouse and a bluetooth keyboard. 
 * Start the system. It will boot into the desktop.
 * Click the Bluetooth logo and select the Add Device option

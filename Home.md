@@ -5,11 +5,10 @@ VBIT2 together with raspi-teletext implements teletext generation on a Raspberry
 A page file must be in MRG tti format. VBIT2 takes page files and generates a teletext stream from them. A teletext stream is simply a stream of character data. If you have Vbit hardware you can feed the stream into vbit-py. Experimenters can feed the stream into other software and hardware. VBIT2 can be compiled and run on Windows or Linux. VBIT2 has been tested on Stretch and Buster Rasbian.
 
 ## Installing
-These instructions details how to get Teefax running on a Raspberry Pi. Teefax is a teletext service informally run by a number of contributors. The software that this uses is VBIT2 together with raspi-teletext. VBIT2 is a replacement for vbit-pi-stream. If you already have installed vbit-pi-stream as an auto starting program, you'll need to disable it.  
+These instructions details how to get Teefax running on a Raspberry Pi. Teefax is a teletext service informally run by a number of contributors. The software that this uses is VBIT2 together with raspi-teletext. 
 
-    sudo update-rc.d -f vbit remove
-
-Install a recent version of Raspbian as detailed at the [download page](https://www.raspberrypi.org/downloads/raspbian/) . Either Raspbian or NOOBS is OK. Get your Pi online using WiFi or wired ethernet.  
+Install a recent version of Raspbian as detailed at the [download page](https://www.raspberrypi.org/downloads/raspbian/) . Either Raspbian or start with NOOBS and ask it to install Raspbian.
+Get your Pi online using WiFi or wired ethernet.  
 Just for my own reference, this is how I get a Pi3 up and running. Your setup will be different. I use a Pi3 with a wireless mouse and a bluetooth keyboard. 
 * Start the system. It will boot into the desktop.
 * Click the Bluetooth logo and select the Add Device option

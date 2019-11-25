@@ -4,19 +4,14 @@ VBIT2 together with raspi-teletext implements teletext generation on a Raspberry
 
 A page file must be in MRG tti format. VBIT2 takes page files and generates a teletext stream from them. A teletext stream is simply a stream of character data. If you have Vbit hardware you can feed the stream into vbit-py. Experimenters can feed the stream into other software and hardware. VBIT2 can be compiled and run on Windows or Linux. VBIT2 has been tested on Stretch and Buster Rasbian.
 
+While you can install VBIT using HDMI, it can only run correctly on composite video. When you want to run VBIT you must switch off. Remove the HDMI cable and connect to your TV using the analogue video port instead and reboot. If you see half a line of flickering dots at the top of the screen you are trying to run VBIT in HDMI mode.
+
 ## Installing
 These instructions details how to get Teefax running on a Raspberry Pi. Teefax is a teletext service informally run by a number of contributors. The software that this uses is VBIT2 together with raspi-teletext. 
 
 Install a recent version of Raspbian as detailed at the [download page](https://www.raspberrypi.org/downloads/raspbian/) . Either Raspbian or start with NOOBS and ask it to install Raspbian.
 Get your Pi online using WiFi or wired ethernet.  
-Just for my own reference, this is how I get a Pi3 up and running. Your setup will be different. I use a Pi3 with a wireless mouse and a bluetooth keyboard. 
-* Start the system. It will boot into the desktop.
-* Click the Bluetooth logo and select the Add Device option
-* Press and hold the Bluetooth logo on the keyboard until the Pairing light flashes. Then follow the screen instructions to pair the keyboard.
-* Now click the network icon. It looks like two lines with a red crosses. Select your WiFi access point and type in the preshared key.
-* Select the Raspberry icon and Preferences->Raspberry Pi Configuration. Select the Localisation option.
-* Select Set Timezone and set Europe/London.
-* Check that the other localisations are correct.
+The first time you run your Pi it will guide you through setting the language and locale, and get you online.
 
 ### Installing a basic Teefax system
 This installs VBIT2 and Teefax pages.

@@ -26,9 +26,9 @@ You can get the Teefax updates by typing `./updatePages.sh`
 
 ### Pi4 video out
 
-If you have a Pi4 you need to add another line to config.txt. Note that this will slow your Pi down so when you are not using teletext you should disable this. 
+If you have a Pi4 you need to add another line to config.txt. Note that this will slow your Pi down so when you are not using teletext you should disable this. Type in "raspi-config" to get to the settings page. Enable PAL output and video out.
 
-Also, raspi-teletext doesn't seem to support Pi4 so it won't generate teletext unless it has been fixed.
+Also, raspi-teletext doesn't seem to support Pi4 so it won't generate teletext unless it has been fixed. Sorry.
 
 sudo nano /boot/config,txt
 ```

@@ -23,6 +23,17 @@ This installs VBIT2 and Teefax pages.
 This process puts a few useful scripts in the /home/pi directory  
 You can start the system manually by typing `./vbit2.sh start`  
 You can get the Teefax updates by typing `./updatePages.sh`
+
+### Pi4 video out
+
+If you have a Pi4 you need to add another line to config.txt. Note that this will slow your Pi down so when you are not using teletext you should disable this. 
+
+Also, raspi-teletext doesn't seem to support Pi4 so it won't generate teletext unless it has been fixed.
+
+sudo nano /boot/config,txt
+```
+enable_tvout=1
+```
   
 ### Making VBIT2 start automatically
 

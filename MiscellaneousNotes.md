@@ -18,4 +18,4 @@ If you are not getting a composite video signal then you may have installed usin
 ```
 
 # Compatibility
-VBIT2 is hardware independent. However, raspi-teletext is specific to the Raspberry Pi. It currently runs on all versions of the Raspberry Pi except for the Pi 4 which I haven't tried. 
+VBIT2 is hardware independent. However, raspi-teletext is specific to the Raspberry Pi.

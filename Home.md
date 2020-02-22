@@ -21,6 +21,3 @@ An install script is provided to set things up for you. From a terminal or conso
 This will download and compile the latest release of VBIT2, raspi-teletext, and start the [[VBIT2 configuration tool|configuration]] to install a teletext service and set startup options.
 
 If you already have an older version of VBIT2 installed, please follow the instructions on [[updating]].
-
-### Raspberry Pi 4
-While VBIT2 will run fine on the Pi 4, raspi-teletext currently isn't able to generate the teletext signal.

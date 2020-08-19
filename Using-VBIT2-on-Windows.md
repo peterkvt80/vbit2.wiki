@@ -2,7 +2,7 @@ VBIT2 is primarily intended to be used on a Raspberry Pi to generate a t42 packe
 
 Vbit2 can be compiled for Microsoft Windows using [msys2](https://www.msys2.org/) and binary releases [are provided](https://github.com/peterkvt80/vbit2/releases).
 
-On its own the `vbit2.exe` is not of much use and will simply print an error to the console and exit. You must provide a directory of .tti page files such as [Teefax](http://teastop.plus.com/svn/teletext/) and tell VBIT2 where to find it using the `--dir` command line argument. If no directory argument is given vbit2 will attempt to look for a directory named `pages` in the current working directory.
+On its own the `vbit2.exe` is not of much use and will simply print an error to the console and exit. You must provide a directory of _.tti_ [[page files]] such as [Teefax](http://teastop.plus.com/svn/teletext/) and tell VBIT2 where to find it using the `--dir` command line argument. If no directory argument is given vbit2 will attempt to look for a directory named `pages` in the current working directory.
 
 VBIT2 will look in the pages directory for a file named `vbit.conf`. This enables the setting of various configuration options for the generated teletext service. (see [[Manual configuration]])
 

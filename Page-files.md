@@ -84,3 +84,15 @@ VBIT2 supports special encoding for non-text rows.
 * VBIT2 checks any page with a page number in the form mFF for OL lines with the row number 29. These are _Magazine-Related Page Enhancement Data_ packets and are not transmitted as part of a page. VBIT2 only imports the X/29 packets from one file per magazine.  
   Lines with designation code $0, $1, and $4 are imported into the system, any other lines are ignored.
 
+VBIT2 treats some pages as _special pages_ based on the page function in either a PF line or X/28 packet, and transmits them out of the normal page sequence.  
+Special pages are any of the following:  
+| Function | Description |
+| --- | --- |
+| $2 | Global Object definition page (GPOP) |
+| $3 | Normal Object definition page (POP) |
+| $4 | Global DRCS downloading page (GDRCS) |
+| $5 | Normal DRCS downloading page (DRCS) |
+| $6 | Magazine Organization table (MOT) |
+| $7 | Magazine Inventory page (MIP) | 
+
+Basic Level 1 Teletext pages and TOP navigation tables are transmitted in the normal page sequence, in page number order.

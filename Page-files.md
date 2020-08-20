@@ -60,7 +60,7 @@ VBIT2 also interprets the following non-standard commands:
   If no RE line is present the page defaults to region 0.
 
 * `PF`– Page Function and Coding.  
-  Takes two arguments. The first argument is a hexadecimal digit in the range $0-$B which defines the page function. The second argument is a hexadecimal digit in the range $0-$3 which defines the page coding. These correspond to the values defined in [ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) §9.4.2.1. Codings $4 and $5 are not currently supported.
+  Takes two arguments. The first argument is a hexadecimal digit in the range $0-$B which defines the page function. The second argument is a hexadecimal digit in the range $0-$3 which defines the page coding. These correspond to the values defined in [ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) §9.4.2.1. Codings $4 and $5 are not currently recognised.  
   If no PF line is present the page defaults to Basic Level 1 Teletext (LOP), coded 7-bit data with odd parity.
 
 VBIT2 supports special encoding for non-text rows.
@@ -79,7 +79,15 @@ VBIT2 supports special encoding for non-text rows.
   If the designation code is in the range $4-$F the remainder of the row encodes 13 groups of 18-bit _triplet_ values in the lower 6 bits of three characters. Bit 6 of each character is set, i.e. all characters are in the range $40-$7F.  
   If both an FL line and an OL line with row 27 and designation code 0 are present, the FL row is transmitted first.  
 
-* If the page coding is set to $0, then VBIT2 transmits packets X/26/0-X/26/15 followed by packets X/1-X/25. Otherwise packets X/1-X/26/15 are transmitted in order.  
+* If the page coding is set to $0 (7-bit odd parity), VBIT2 transmits packets X/26/0-X/26/15 followed by packets X/1-X/25. Otherwise packets X/1-X/26/15 are transmitted in order.
+
+* Page coding $1 (8-bit data) is not currently supported from page files.  
+
+* If the page coding is set to $2, VBIT2 interprets packet X/1-X/25 content using the same encoding as packets X/26.  
+  Only one OL line of each row number is permitted. i.e. the first character does not act as a designation code.
+
+* If the page coding is set to $3, VBIT2 interprets packet X/1-X/25 content as 40 nibbles using the same encoding as packets X/27/0-X/27/3.
+  Only one OL line of each row number is permitted. i.e. the first character does not act as a designation code.
 
 * VBIT2 checks any page with a page number in the form mFF for OL lines with the row number 29. These are _Magazine-Related Page Enhancement Data_ packets and are not transmitted as part of a page. VBIT2 only imports the X/29 packets from one file per magazine.  
   Lines with designation code $0, $1, and $4 are imported into the system, any other lines are ignored.

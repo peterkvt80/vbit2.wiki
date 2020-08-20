@@ -50,7 +50,7 @@ VBIT2 interprets the following standard commands:
 
 * `FL` – Fastext Link.  
   Takes six arguments. Each argument is a three digit page number in the form _mpp_ corresponding to a FLOF linked page per [ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) Annex H.  
-  All links are generated with subcode 3F7F. Unused links may be coded 0 or 8FF.  
+  All links are generated with subcode 3F7F. Unused links may be coded 0 or 8FF. The transmitted CRC word in is incorrect.  
   If no FL line is present, or all links are 8FF, no packet is generated.
 
 VBIT2 also interprets the following non-standard commands:
@@ -60,6 +60,27 @@ VBIT2 also interprets the following non-standard commands:
   If no RE line is present the page defaults to region 0.
 
 * `PF`– Page Function and Coding.  
-  Takes two arguments. The first argument is a hexadecimal digit in the range $0-$B which defines the page function. The second argument is a hexadecimal digit in the range $0-$5 which defines the page coding. These correspond to the values defined in [ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) §9.4.2.1.  
+  Takes two arguments. The first argument is a hexadecimal digit in the range $0-$B which defines the page function. The second argument is a hexadecimal digit in the range $0-$3 which defines the page coding. These correspond to the values defined in [ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) §9.4.2.1. Codings $4 and $5 are not currently supported.
   If no PF line is present the page defaults to Basic Level 1 Teletext (LOP), coded 7-bit data with odd parity.
+
+VBIT2 supports special encoding for non-text rows.
+
+* For OL lines with row number 26, 28, or 29, the second argument is interpreted as an _enhancement packet_.  
+  The low 4 bits of the first character is the packet designation code [$0-$F], the remaining characters encode 13 groups of 18-bit _triplet_ values in the lower 6 bits of three characters. Bit 6 of each character is set, i.e. all characters are in the range $40-$7F.  
+  This is the enhancement packet data before hamming encoding, which is performed internally by VBIT2.  
+  Each of these row number may have up to 16 OL lines with unique designation codes.  
+
+* If an OL line for row 28 with designation code 0, 2, 3, or 4 is encountered, VBIT2 will set the page function and coding of the page based on the packet content.  
+  This overrides the values set by an earlier PF line.
+
+* OL lines with row number 27 are interpreted as linking packets.  
+  The low 4 bits of the first character is the packet designation code [$0-$F].  
+  If the designation code is in the range $0-$3 the remainder of the row encodes 39 nibbles in the low 4 bits. Bit 6 of each character is set, i.e. all characters are in the range $40-$4F. The transmitted CRC word in X/27/0 is incorrect.  
+  If the designation code is in the range $4-$F the remainder of the row encodes 13 groups of 18-bit _triplet_ values in the lower 6 bits of three characters. Bit 6 of each character is set, i.e. all characters are in the range $40-$7F.  
+  If both an FL line and an OL line with row 27 and designation code 0 are present, the FL row is transmitted first.  
+
+* If the page coding is set to $0, then VBIT2 transmits packets X/26/0-X/26/15 followed by packets X/1-X/25. Otherwise packets X/1-X/26/15 are transmitted in order.  
+
+* VBIT2 checks any page with a page number in the form mFF for OL lines with the row number 29. These are _Magazine-Related Page Enhancement Data_ packets and are not transmitted as part of a page. VBIT2 only imports the X/29 packets from one file per magazine.  
+  Lines with designation code $0, $1, and $4 are imported into the system, any other lines are ignored.
 

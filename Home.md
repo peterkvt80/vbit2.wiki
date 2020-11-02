@@ -6,6 +6,8 @@ A page file must be in MRG tti format. VBIT2 takes page files and generates a te
 
 While you can install VBIT using HDMI, it can only run correctly on composite video. When you want to run VBIT you must switch off. Remove the HDMI cable and connect to your TV using the analogue video port instead and reboot. If you see half a line of flickering dots at the top of the screen you are trying to run VBIT in HDMI mode.
 
+All original form-factor Raspberry Pi models are supported with an appropriate composite video cable. The Raspberry Pi Zero models can be used via their unpopulated 0.1" composite video header connector. The Raspberry Pi 400 keyboard computer cannot be used as it does not provide the required analogue video output.
+
 ## Installing
 These instructions detail how to get a VBIT2 teletext system running on a Raspberry Pi and generating a teletext signal for your TV with raspi-teletext. 
 

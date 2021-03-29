@@ -20,6 +20,6 @@ An install script is provided to set things up for you. From a terminal or conso
 
 `source <(wget -O - https://raw.githubusercontent.com/peterkvt80/vbit2/master/getvbit2)`
 
-This will download and compile the latest release of VBIT2, raspi-teletext, and start the [[VBIT2 configuration tool|configuration]] to install a teletext service and set startup options.
+This will download and compile the latest release of VBIT2, raspi-teletext, and start the [[VBIT2 configuration tool|Configuring services using vbit config]] to install a teletext service and set startup options.
 
 If you already have an older version of VBIT2 installed, please follow the instructions on [[updating]].

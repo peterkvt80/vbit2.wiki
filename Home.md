@@ -22,4 +22,8 @@ An install script is provided to set things up for you. From a terminal or conso
 
 This will download and compile the latest release of VBIT2, raspi-teletext, and start the [[VBIT2 configuration tool|Configuring services using vbit config]] to install a teletext service and set startup options.
 
+There are a couple YouTube videos of people installing the system
+* Detailed technical look with a few peeks under the hood. [NiksCave teletext install](https://www.youtube.com/watch?v=PQLhmKh1qI4)
+* Shorter and entertaining guide for absolute beginners. [Tomodachisim534 teletext install](https://youtu.be/t8CNr6-9620)
+
 If you already have an older version of VBIT2 installed, please follow the instructions on [[updating]].

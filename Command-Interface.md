@@ -2,9 +2,10 @@ A command interface is available via a network port. There are two types of mess
 
 To enable the command processor, vbit2 needs the config file to set enable_command_port true. You can also supply the port number using command_port which defaults to 5570 if not specified.
 
-So where is the config file? By default it is in the same location as the teletext pages and is called vbit.conf. The settings are documented inside this file. You need to set
+So where is the config file? By default it is in the same location as the teletext pages and is called vbit.conf. However, you shouldn't touch vbit.conf but instead put additional settings in a new file called vbit.conf.override. You need to set
 ```
 enable_command_port=true
+command_port=5570
 ```
 For subtitles the Newfor protocol is used. This is detailed in the Polistream Nufor document. See also my project newfor-subtitles for a client code example.
 

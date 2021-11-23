@@ -19,3 +19,10 @@ If you are not getting a composite video signal then you may have installed usin
 
 # Compatibility
 VBIT2 is hardware independent. However, raspi-teletext is specific to the Raspberry Pi.
+
+# teefax
+vbit2-config is normally used to manage the teletext sources. You might want to know that the Teefax SVN server is hosted at
+```
+http://teastop.plus.com/svn/teletext/
+```
+in case you want to configure it yourself.

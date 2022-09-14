@@ -4,11 +4,11 @@ VBIT2 together with raspi-teletext implements teletext generation on a Raspberry
 
 A page file must be in MRG tti format. VBIT2 takes page files and generates a teletext stream from them. A teletext stream is simply a stream of character data. If you have Vbit hardware you can feed the stream into vbit-py. Experimenters can feed the stream into other software and hardware. VBIT2 can be compiled and run on Windows or Linux. VBIT2 has been tested on _Stretch_ and _Buster_ Raspberry Pi OS.
 
-VBIT2 appears to run ok on the latest _Bullseye_ release of Raspberry Pi OS, but a change must be made to the boot config to allow raspi-teletext to work correctly as detailed below.
+VBIT2 appears to run ok on the latest _Bullseye_ release of Raspberry Pi OS, but a change must be made to the boot config to allow raspi-teletext to work correctly as detailed near the bottom of this page. If you're installing a fresh system though it's easier to stick with _Buster_. i.e. _Raspberry Pi OS (Legacy)_.
 
 While you can install VBIT using HDMI, it can only run correctly on composite video. When you want to run VBIT you must switch off. Remove the HDMI cable and connect to your TV using the analogue video port instead and reboot. If you see half a line of flickering dots at the top of the screen you are trying to run VBIT in HDMI mode.
 
-All original form-factor Raspberry Pi models are supported with an appropriate composite video cable. The Raspberry Pi Zero models can be used via their unpopulated 0.1" composite video header connector. The Raspberry Pi 400 keyboard computer cannot be used as it does not provide the required analogue video output.
+All original form-factor Raspberry Pi models are supported with an appropriate composite video cable. The Raspberry Pi Zero models can be used via their unpopulated composite video header connector/solder pads. The Raspberry Pi 400 keyboard computer cannot be used as it does not provide the required analogue video output.
 
 ## Installing
 These instructions detail how to get a VBIT2 teletext system running on a Raspberry Pi and generating a teletext signal for your TV with raspi-teletext. 

@@ -1,5 +1,10 @@
 The VBIT2 binary generates a teletext packet stream in _t42_ format on stdout, to be piped to another program such as [raspi-teletext](https://github.com/ali1234/raspi-teletext).
 
+Alternative output formats can be selected using the `--format` command line argument:
+* `t42` – The default 42 byte format.
+* `raw` – As above but includes the three byte clock run-in and framing code. i.e. 45 byte packets.
+* `PES` – A Packetized Elementary Stream for multiplexing into an mpeg transport stream for DVB-TXT.
+
 The pages in the teletext service are loaded from _.tti_ [[page files]] in the directory given by the `--dir` argument on the command line.
 
 Configuration settings for the service are read from `vbit.conf` in the page directory. VBIT2 also checks for a `vbit.conf.override` file which enables overriding individual settings without altering the main configuration file. (For example where a public service is retrieved from a version control system).

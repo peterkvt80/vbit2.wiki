@@ -10,9 +10,9 @@ VBIT2 interprets the following standard commands:
   If no PN line is present the page number defaults to 1FF.
 
 * `CT` – Cycle Time.  
-  Takes two arguments. The first argument is the carousel cycle time in seconds. The second argument is `C` for cycled or `T` for timed.  
-  VBIT2 ignores the second argument and treats all pages as Timed. The cycle time is a best-effort minimum cycle time unless out of sequence updates are enabled in the Page Status.  
-  If no CT line is present the cycle time defaults to 8 seconds.
+  Takes two arguments. The first argument is the carousel cycle in magazine cycles or seconds. The second argument is `C` for cycled or `T` for timed.  
+  In `cycle` mode the carousel is advanced after `n` loops of the magazine cycle. In `timed` mode the cycle time is a best-effort minimum cycle time unless out of sequence updates are enabled in the Page Status.  
+  If no CT line is present the cycle time defaults to 1 magazine cycle.
 
 * `PS` – Page Status.  
   Takes a single 4 digit hexadecimal value which define the state of teletext control bits ([ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) §9.3.1.3) and transmit flag for the page: 

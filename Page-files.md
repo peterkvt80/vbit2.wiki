@@ -60,7 +60,7 @@ VBIT2 also interprets the following non-standard commands:
   If no RE line is present the page defaults to region 0.
 
 * `PF`– Page Function and Coding.  
-  Takes two arguments. The first argument is a hexadecimal digit in the range $0-$B which defines the page function. The second argument is a hexadecimal digit in the range $0-$3 which defines the page coding. These correspond to the values defined in [ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) §9.4.2.1. Codings $4 and $5 are not currently recognised.  
+  Takes two arguments. The first argument is a hexadecimal digit in the range $0-$B which defines the page function. The second argument is a hexadecimal digit in the range $0-$3 which defines the page coding. These correspond to the values defined in [ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) §9.4.2.1.  
   If no PF line is present the page defaults to Basic Level 1 Teletext (LOP), coded 7-bit data with odd parity.
 
 VBIT2 supports special encoding for non-text rows.

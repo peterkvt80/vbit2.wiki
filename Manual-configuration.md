@@ -19,7 +19,7 @@ The following keys are defined:
 * `full_field` – Non-multiplexed teletext transmission. Not currently implemented.
 * `status_display` – A 20 character string sent in the Broadcast Service Data Packet.
 * `subtitle_repeats` – Number of times a subtitle transmission is repeated when using the [[Newfor subtitle interface]].
-* `enable_command_port` – Enable the network [Command interface]. Defaults to `false`.
+* `enable_command_port` – Enable the network [[Command interface]]. Defaults to `false`.
 * `command_port` – TCP port number on which the command interface listens. Defaults to `5570`.
 * `lines_per_field` – Specifies the number of VBI lines required per video field. This value must match the rate at which packets are consumed. Defaults to `16`.
 * `magazine_priority` – Set the priority of each magazine where 1 is highest priority and 9 is lowest. These are the initial value of internal counters which are used to determine how often a magazine should generate a packet. The values correspond to magazine 8,1,2,3,4,5,6,7. Defaults to `9,3,3,6,3,3,5,6`.

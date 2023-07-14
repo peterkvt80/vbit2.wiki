@@ -1,12 +1,10 @@
 # Welcome to the vbit2 wiki!
 ## Introduction
-VBIT2 together with raspi-teletext implements teletext generation on a Raspberry Pi. VBIT2 handles carousels using a timer for precise timing unlike simpler systems. It also handles all transmission flags so it can be used for subtitles, newsflash and header inhibit etc. It has a system to format various fields such as time into the header and rows. VBIT2 loads files into memory and plays them out from there so it has a very low CPU usage. It has a file monitor which can add, update, and delete pages from memory whenever the corresponding page file is changed. 
+VBIT2 generates a raw teletext packet stream from a collection of teletext [[page files]]. It can be used in combination with [raspi-teletext](https://github.com/ali1234/raspi-teletext) to provide a teletext signal to a television using only a Raspberry Pi.
 
-A page file must be in MRG tti format. VBIT2 takes page files and generates a teletext stream from them. A teletext stream is simply a stream of character data. If you have Vbit hardware you can feed the stream into vbit-py. Experimenters can feed the stream into other software and hardware. VBIT2 can be compiled and run on Windows or Linux. VBIT2 has been tested on _Buster_ and _Bullseye_ Raspberry Pi OS.
+VBIT2 can also be used with Vbit hardware inserters via the [vbit-py](https://github.com/peterkvt80/vbit-py) driver.
 
-While you can install VBIT using HDMI, it can only run correctly on composite video. When you want to run VBIT you must switch off. Remove the HDMI cable and connect to your TV using the analogue video port instead and reboot. If you see half a line of flickering dots at the top of the screen you are trying to run VBIT in HDMI mode.
-
-All original form-factor Raspberry Pi models are supported with an appropriate composite video cable. The Raspberry Pi Zero models can be used via their unpopulated composite video header connector/solder pads. The Raspberry Pi 400 keyboard computer cannot be used as it does not provide the required analogue video output.
+VBIT2 can be compiled and run on Windows or Linux. VBIT2 has been tested on _Buster_ and _Bullseye_ Raspberry Pi OS.
 
 ## Installing
 These instructions detail how to get a VBIT2 teletext system running on a Raspberry Pi and generating a teletext signal for your TV with raspi-teletext. 
@@ -28,3 +26,9 @@ There are a couple YouTube videos of people installing the system
 * Shorter and entertaining guide for absolute beginners. [Tomodachisim534 teletext install](https://youtu.be/t8CNr6-9620)
 
 If you already have an older version of VBIT2 installed, please follow the instructions on [[updating]].
+
+### Video output
+While you can install VBIT and raspi-teletext using HDMI, the teletext signal can only be decode via (PAL) composite video on a compatible television.
+When you want to run VBIT you must switch off. Remove the HDMI cable and connect to your TV using the analogue video port instead and reboot. If you see half a line of flickering dots at the top of the screen you are trying to run VBIT in HDMI mode.
+
+All original form-factor Raspberry Pi models are supported with an appropriate composite video cable. The Raspberry Pi Zero models can be used via their unpopulated composite video header connector/solder pads. The Raspberry Pi 400 keyboard computer cannot be used as it does not provide the required analogue video output.

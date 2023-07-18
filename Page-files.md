@@ -89,7 +89,9 @@ VBIT2 supports special encoding for non-text rows.
 * If the page coding is set to $3, VBIT2 interprets packet X/1-X/25 content as 40 nibbles using the same encoding as packets X/27/0-X/27/3.
   Only one OL line of each row number is permitted. i.e. the first character does not act as a designation code.
 
-* VBIT2 checks any page with a page number in the form mFF for OL lines with the row number 29. These are _Magazine-Related Page Enhancement Data_ packets and are not transmitted as part of a page. VBIT2 only imports the X/29 packets from one file per magazine.  
+* VBIT2 checks any page with a page number in the form mFF for magazine specific settings.  
+  An OL line with row number 0 can be used to set a custom header, using the same template substitutions as the `header_template` in `vbit.conf`.  
+  OL lines with the row number 29 are _Magazine-Related Page Enhancement Data_ packets and are not transmitted as part of a page.  
   Lines with designation code $0, $1, and $4 are imported into the system, any other lines are ignored.
 
 VBIT2 treats some pages as _special pages_ based on the page function in either a PF line or X/28 packet, and transmits them out of the normal page sequence.  

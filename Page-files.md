@@ -50,7 +50,7 @@ VBIT2 interprets the following standard commands:
 
 * `FL` – Fastext Link.  
   Takes six arguments. Each argument is a three digit page number in the form _mpp_ corresponding to a FLOF linked page per [ETS 300 706](https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf) Annex H.  
-  All links are generated with subcode 3F7F. Unused links may be coded 0 or 8FF. The transmitted CRC word in is incorrect.  
+  All links are generated with subcode 3F7F. Unused links may be coded 0 or 8FF.  
   If no FL line is present, or all links are 8FF, no packet is generated.
 
 VBIT2 also interprets the following non-standard commands:
@@ -75,7 +75,7 @@ VBIT2 supports special encoding for non-text rows.
 
 * OL lines with row number 27 are interpreted as linking packets.  
   The low 4 bits of the first character is the packet designation code [$0-$F].  
-  If the designation code is in the range $0-$3 the remainder of the row encodes 39 nibbles in the low 4 bits. Bit 6 of each character is set, i.e. all characters are in the range $40-$4F. The transmitted CRC word in X/27/0 is incorrect.  
+  If the designation code is in the range $0-$3 the remainder of the row encodes 39 nibbles in the low 4 bits. Bit 6 of each character is set, i.e. all characters are in the range $40-$4F. The transmitted CRC word in X/27/0 is generated automatically.  
   If the designation code is in the range $4-$F the remainder of the row encodes 13 groups of 18-bit _triplet_ values in the lower 6 bits of three characters. Bit 6 of each character is set, i.e. all characters are in the range $40-$7F.  
   If both an FL line and an OL line with row 27 and designation code 0 are present, the FL row is transmitted first.  
 

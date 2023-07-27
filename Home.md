@@ -28,7 +28,7 @@ There are a couple YouTube videos of people installing the system
 If you already have an older version of VBIT2 installed, please follow the instructions on [[updating]].
 
 ### Video output
-While you can install VBIT and raspi-teletext using HDMI, the teletext signal can only be decode via (PAL) composite video on a compatible television.
-When you want to run VBIT you must switch off. Remove the HDMI cable and connect to your TV using the analogue video port instead and reboot. If you see half a line of flickering dots at the top of the screen you are trying to run VBIT in HDMI mode.
+While you can install VBIT and raspi-teletext using HDMI, the teletext signal can only be decoded via (PAL) composite video on a compatible television.
+When you want to switch from HDMI to running VBIT you first must switch off your Pi. Remove the HDMI cable and connect to your TV using the analogue video port instead and reboot. If you see half a line of flickering dots at the top of the screen you are trying to run VBIT in HDMI mode.
 
 All original form-factor Raspberry Pi models are supported with an appropriate composite video cable. The Raspberry Pi Zero models can be used via their unpopulated composite video header connector/solder pads. The Raspberry Pi 400 keyboard computer cannot be used as it does not provide the required analogue video output.

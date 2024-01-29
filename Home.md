@@ -19,7 +19,10 @@ The first time you run your Pi it will guide you through setting the language an
 ### Installing VBIT2
 An install script is provided to set things up for you. From a terminal or console window enter:
 
-`source <(wget -O - https://raw.githubusercontent.com/peterkvt80/vbit2/master/getvbit2)`
+```
+wget https://raw.githubusercontent.com/peterkvt80/vbit2/master/getvbit2
+bash getvbit2
+```
 
 This will download and compile the latest release of VBIT2, raspi-teletext, and start the [[VBIT2 configuration tool|Configuring services using vbit config]] to install a teletext service and set startup options.
 

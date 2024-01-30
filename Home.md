@@ -4,9 +4,9 @@ VBIT2 generates a raw teletext packet stream from a collection of teletext [[pag
 
 VBIT2 can also be used with Vbit hardware inserters via the [vbit-py](https://github.com/peterkvt80/vbit-py) driver.
 
-VBIT2 can be compiled and run on Windows or Linux. VBIT2 has been tested on _Buster_ and _Bullseye_ Raspberry Pi OS.
+VBIT2 can be compiled and run on Windows or Linux. VBIT2 has been tested on _Buster_, _Bullseye_, and _Bookworm_ (Lite) Raspberry Pi OS.
 
-Teletext signal output via composite using _raspi-teletext_ is **not available** in Raspberry Pi OS 12 _Bookworm_.
+The getvbit2 install script configures Raspberry Pi OS the deprecated legacy graphics driver so it is strongly recommended not to use the install script on a Raspberry Pi OS Desktop _Bookworm_ install.
 
 ## Installing
 These instructions detail how to get a VBIT2 teletext system running on a Raspberry Pi and generating a teletext signal for your TV with raspi-teletext. 

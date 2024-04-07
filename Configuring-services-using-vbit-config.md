@@ -24,7 +24,9 @@ Once a service is installed the other menu options become available.
 
 [[images/vbit-config4.png]]
 
-The `Options` menu enables you to set VBIT2 to run at boot, and keep the selected teletext automatically updated. The checkboxes can be selected or cleared using the spacebar.
+The `Options` menu enables you to set VBIT2 to run automatically at boot, and keep the selected teletext automatically updated. The checkboxes can be selected or cleared using the spacebar.
+
+The teletext packet server option activates a network server, see [[Miscellaneous notes|Miscellaneous-notes#network-packet-server]].
 
 ### Custom services
 

@@ -5,6 +5,7 @@ Alternative output formats can be selected using the `--format` command line arg
 * `raw` – As above but includes the three byte clock run-in and framing code. i.e. 45 byte packets.
 * `ts` – An mpeg transport stream containing a DVB-TXT stream with program clock reference(PCR) and presentation time stamps(PTS).
 * `tsnpts` – as `ts` but omitting PCR and PTS.
+* `none` – Disables stdout output entirely. Intended for use with the `--packetserver` option.
 
 The pages in the teletext service are loaded from _.tti_ [[page files]] in the directory given by the `--dir` argument on the command line.
 
@@ -28,3 +29,5 @@ The following keys are defined:
 * `magazine_priority` – Set the priority of each magazine where 1 is highest priority and 9 is lowest. These are the initial value of internal counters which are used to determine how often a magazine should generate a packet. The values correspond to magazine 8,1,2,3,4,5,6,7. Defaults to `9,3,3,6,3,3,5,6`.
 
 Magazine specific enhancement data (_packet 29_) can be configured using special [[page files]].
+
+An integrated TCP packet server can be enabled using the `--packetserver` argument which requires a valid port number. See [[Miscellaneous notes|Miscellaneous-notes#network-packet-server]].

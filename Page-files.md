@@ -6,9 +6,9 @@ VBIT2 interprets the following standard commands:
 
 * `PN` – Page Number.  
   Takes a single 5 digit number in the form _mppss_, where `m` is the magazine number [1-8], `pp` is the hexadecimal page number [00-FF], and `ss` is a decimal subpage number.  
-  If multiple PN lines are encountered, the file is considered to be a carousel and subpages are created for subsequent lines.  
+  If multiple PN lines are encountered, the file is considered to be a carousel and subpages are created for subsequent lines. The magazine and page number (_mpp_) must be the same for all subpages in the file.  
   If no PN line is present the page number defaults to 1FF.
-
+  
 * `CT` – Cycle Time.  
   Takes two arguments. The first argument is the carousel cycle in magazine cycles or seconds. The second argument is `C` for cycled or `T` for timed.  
   In `cycle` mode the carousel is advanced after `n` loops of the magazine cycle. In `timed` mode the cycle time is a best-effort minimum cycle time unless out of sequence updates are enabled in the Page Status.  

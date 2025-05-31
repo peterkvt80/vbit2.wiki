@@ -17,8 +17,9 @@ Get your Pi online using WiFi or wired ethernet.
 The first time you run your Pi it will guide you through setting the language and locale, and get you online.
 
 ### Installing VBIT2
-An install script is provided to set things up for you. From a terminal or console window enter:
+**The following section is only applicable to the Raspberry Pi with the operating systems detailed above.**
 
+An install script is provided to set things up for you. From a terminal or console window enter:
 ```
 wget https://raw.githubusercontent.com/peterkvt80/vbit2/master/getvbit2
 bash getvbit2

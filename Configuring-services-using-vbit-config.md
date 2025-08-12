@@ -28,6 +28,8 @@ The `Options` menu enables you to set VBIT2 to run automatically at boot, and ke
 
 The teletext packet server option activates a network server, see [[Miscellaneous notes|Miscellaneous-notes#network-packet-server]].
 
+The control interface server option activates the [[VBIT2 control interface|Control Interface]]. The default port is `1992`. This can be changed by editing the `interfaceServerPort` value in `~/.teletext-services/config.json`
+
 ### Custom services
 
 The `Custom service` sub menu permits the installation of services that are not pre-configured in vbit-config.

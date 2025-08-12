@@ -22,12 +22,11 @@ The following keys are defined:
 * `network_identification_code` and `country_network_identification` – Unique 16 bit hexadecimal codes assigned to television networks in [ETSI TR 101 231](https://www.etsi.org/deliver/etsi_tr/101200_101299/101231/01.02.03_60/tr_101231v010203p.pdf). Default to `0000`.
 * `full_field` – Non-multiplexed teletext transmission. Not currently implemented.
 * `status_display` – A 20 character string sent in the Broadcast Service Data Packet.
-* `subtitle_repeats` – Number of times a subtitle transmission is repeated when using the [[Newfor subtitle interface]].
-* `enable_command_port` – Enable the network [[Command interface]]. Defaults to `false`.
-* `command_port` – TCP port number on which the command interface listens. Defaults to `5570`.
 * `lines_per_field` – Specifies the number of VBI lines required per video field. This value must match the rate at which packets are consumed. Defaults to `16`.
 * `magazine_priority` – Set the priority of each magazine where 1 is highest priority and 9 is lowest. These are the initial value of internal counters which are used to determine how often a magazine should generate a packet. The values correspond to magazine 8,1,2,3,4,5,6,7. Defaults to `9,3,3,6,3,3,5,6`.
 
 Magazine specific enhancement data (_packet 29_) can be configured using special [[page files]].
 
 An integrated TCP packet server can be enabled using the `--packetserver` argument which requires a valid port number. See [[Miscellaneous notes|Miscellaneous-notes#network-packet-server]].
+
+The control interface server can be enabled using the `--interface` argument which requires a valid port number. See [[Control Interface]].

@@ -1,3 +1,7 @@
+**This command interface will be removed from version 2.8.0. See [[Control Interface]] for documentation of the interface introduced in [2.8.0-pre](https://github.com/peterkvt80/vbit2/releases/tag/v2.8.0-pre)**
+
+---
+
 A command interface is available via a network port. There are two types of message that can be sent. Newfor subtitle messages and MRG style ATP620/DTP620 commands. The default port number is 5570.
 
 To enable the command processor, vbit2 needs the config file to set enable_command_port true. You can also supply the port number using command_port which defaults to 5570 if not specified.

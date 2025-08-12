@@ -1,3 +1,5 @@
+**This command interface will be removed from version 2.8.0. See [[Control Interface]] for documentation of the interface introduced in [2.8.0-pre](https://github.com/peterkvt80/vbit2/releases/tag/v2.8.0-pre)**
+
 # Commands implemented by the XPT620 control interface
 Commands are a single character followed by parameters. There are no separators between the command and parameters.
 ## Inserter Identity 

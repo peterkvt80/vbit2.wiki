@@ -67,6 +67,7 @@ VBIT2 supports special encoding for non-text rows.
 
 * For OL lines with row number 26, 28, or 29, the second argument is interpreted as an _enhancement packet_.  
   The low 4 bits of the first character is the packet designation code [$0-$F], the remaining characters encode 13 groups of 18-bit _triplet_ values in the lower 6 bits of three characters. Bit 6 of each character is set, i.e. all characters are in the range $40-$7F.  
+  Within each group of three characters, the first contains the least significant bits, and the most in the last.  
   This is the enhancement packet data before hamming encoding, which is performed internally by VBIT2.  
   Each of these row number may have up to 16 OL lines with unique designation codes.  
 
@@ -77,7 +78,6 @@ VBIT2 supports special encoding for non-text rows.
   The low 4 bits of the first character is the packet designation code [$0-$F].  
   If the designation code is in the range $0-$3 the remainder of the row encodes 39 nibbles in the low 4 bits. Bit 6 of each character is set, i.e. all characters are in the range $40-$4F. The transmitted CRC word in X/27/0 is generated automatically.  
   If the designation code is in the range $4-$F the remainder of the row encodes 13 groups of 18-bit _triplet_ values in the lower 6 bits of three characters. Bit 6 of each character is set, i.e. all characters are in the range $40-$7F.  
-  If both an FL line and an OL line with row 27 and designation code 0 are present, the FL row is transmitted first.  
 
 * If the page coding is set to $0 (7-bit odd parity), VBIT2 transmits packets X/26/0-X/26/15 followed by packets X/1-X/25. Otherwise packets X/1-X/26/15 are transmitted in order.
 
@@ -92,7 +92,6 @@ VBIT2 supports special encoding for non-text rows.
 * VBIT2 checks any page with a page number in the form mFF for magazine specific settings.  
   An OL line with row number 0 can be used to set a custom header, using the same template substitutions as the `header_template` in `vbit.conf`.  
   OL lines with the row number 29 are _Magazine-Related Page Enhancement Data_ packets and are not transmitted as part of a page.  
-  Lines with designation code $0, $1, and $4 are imported into the system, any other lines are ignored.
 
 VBIT2 treats some pages as _special pages_ based on the page function in either a PF line or X/28 packet, and transmits them out of the normal page sequence.  
 Special pages are any of the following:  

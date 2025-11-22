@@ -6,15 +6,15 @@ VBIT2 can also be used with Vbit hardware inserters via the [vbit-py](https://gi
 
 VBIT2 can be compiled and run on Windows or Linux. VBIT2 has been tested on _Buster_, _Bullseye_, and _Bookworm_ (Lite) Raspberry Pi OS.
 
-The getvbit2 install script configures Raspberry Pi OS to use the deprecated legacy graphics driver so it is strongly recommended not to use the install script on a Raspberry Pi OS Desktop 12 (_Bookworm_) install. It **will not work** on Raspberry Pi OS 13 (_Trixie_).
+The getvbit2 install script configures Raspberry Pi OS to use the deprecated legacy graphics driver so it is strongly recommended not to use the install script on a Raspberry Pi OS Desktop 12 (_Bookworm_) install.  
+It **will not work** on Raspberry Pi OS 13 (_Trixie_).
 
 ## Installing
 These instructions detail how to get a VBIT2 teletext system running on a Raspberry Pi and generating a teletext signal for your TV with raspi-teletext. 
 
 Install a suitable Raspbian or Raspberry Pi OS image (see above) to a blank SD card.
 
-Get your Pi online using WiFi or wired ethernet.  
-The first time you run your Pi it will guide you through setting the language and locale, and get you online.
+Get your Pi online using WiFi or wired ethernet.
 
 ### Installing VBIT2
 **The following section is only applicable to the Raspberry Pi with the operating systems detailed above.**

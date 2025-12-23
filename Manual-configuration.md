@@ -11,6 +11,8 @@ The pages in the teletext service are loaded from _.tti_ [[page files]] in the d
 
 For mpeg transport stream output the packet identifier (PID) for the teletext stream can be set with the `--pid` argument. This argument accepts a decimal integer. The default PID is 32.
 
+The `--debug` argument takes a value from 0 to 4, which controls how verbose VBIT2 will be on stderr. By default VBIT2 is silent (equivalent to `--debug 0`).
+
 Configuration settings for the service are read from `vbit.conf` in the page directory. VBIT2 also checks for a `vbit.conf.override` file which enables overriding individual settings without altering the main configuration file. (For example where a public service is retrieved from a version control system).
 
 The `vbit.conf` file is a text based `key=value` format (_ini_ style). [An example is provided](https://raw.githubusercontent.com/peterkvt80/vbit2/master/example-vbit.conf) in the VBIT2 source.
@@ -23,7 +25,8 @@ The following keys are defined:
 * `full_field` – Non-multiplexed teletext transmission. Not currently implemented.
 * `status_display` – A 20 character string sent in the Broadcast Service Data Packet.
 * `lines_per_field` – Specifies the number of VBI lines required per video field. This value must match the rate at which packets are consumed. Defaults to `16`.
-* `magazine_priority` – Set the priority of each magazine where 1 is highest priority and 9 is lowest. These are the initial value of internal counters which are used to determine how often a magazine should generate a packet. The values correspond to magazine 8,1,2,3,4,5,6,7. Defaults to `9,3,3,6,3,3,5,6`.
+* `magazine_priority` – Set the priority of each magazine where 1 is highest priority and 9 is lowest. These are the initial value of internal counters which are used to determine how often a magazine should generate a packet. The values correspond to magazine 8,1,2,3,4,5,6,7. Defaults to `9,3,3,6,3,3,5,6`.  
+The resulting cycle timings can be observed by setting the debug level to 4.
 
 Magazine specific enhancement data (_packet 29_) can be configured using special [[page files]].
 

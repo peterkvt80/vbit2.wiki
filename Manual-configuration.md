@@ -33,3 +33,5 @@ Magazine specific enhancement data (_packet 29_) can be configured using special
 An integrated TCP packet server can be enabled using the `--packetserver` argument which requires a valid port number. See [[Miscellaneous notes|Miscellaneous-notes#network-packet-server]].
 
 The control interface server can be enabled using the `--interface` argument which requires a valid port number. See [[Control Interface]].
+
+`--packetserver` and `--interface` both accept an optional second parameter which sets the maximum number of connections (default 5). 0 for no limit.

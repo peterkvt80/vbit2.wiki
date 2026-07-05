@@ -51,6 +51,7 @@ Possible error/status values:
 |-----|-----------|-------------------------------------------------|
 |`&00`|`DCRAW`    | Push a raw packet data to data broadcast buffer.|
 |`&01`|`DCFORMATA`| Push a format A data broadcast packet to buffer.|
+|`&02`|`DCFORMATB`| Load a format B data broadcast payload bundle.  |
   
 Undefined sub-commands return `CMDERR`.
 `DBCASTAPI` commands are only valid for channels 1-15.
@@ -89,6 +90,25 @@ Possible error/status values:
 |`CMDTRUNC`|Packet was added to data broadcast buffer but payload data was truncated.|
 |`CMDBUSY` |Data broadcast buffer is currently full.                                 |
 |`CMDERR`  |No or invalid data channel selected.                                     |
+
+#### DCFORMATB - Push a format B data broadcast payload to buffer - version 1.1.0 up:
+This command encodes and inserts a format B data broadcast payload for transmission. It takes addressing and flag bits, and one half of a 490 byte application data bundle payload. Two DCFORMATB invocations are therefore required to inject each application data bundle.
+The fourth byte holds the *AN* in `bits 0-1`, *AI* in `bits 2-5`, and a *payload half flag* in `bit 7`. `bit 6` is reserved.
+The remaining bytes contain one half of the application data bundle. The first 245 bytes are loaded when the payload half flag is clear, and the remaining 245 bytes when set. The halves must be loaded in order, and the addressing bits of the two invocations must match. If an invalid second payload half is submitted, an error will be returned and the buffer is cleared.
+    
+    byte:      0        1          2            3          4         248
+    value: [  &F9 ][   &01   ][   &02   ][ AN+AI+Flags ][ byte ]···[ byte ]
+           (length)(DBCASTAPI)(DCFORMATB)               ( 1/2 data bundle )
+    
+Only one application data bundle may be buffered at a time, and subsequent invocations will return a busy state until all packets have been moved to the data broadcast transmission buffer.
+
+The command returns a status/error code.
+Possible error/status values:
+| Code     | Reason                                                                  |
+|----------|-------------------------------------------------------------------------|
+|`CMDOK`   |Payload half loaded successfully.                                        |
+|`CMDBUSY` |IDL B payload buffer is currently full.                                  |
+|`CMDERR`  |No or invalid data channel selected, or invalid arguments.               |
 
 ### CONFIGAPI - VBIT2 configuration API command - version 1.0.0 up:
 The third byte selects a sub-command. The following sub-command bytes are defined:
